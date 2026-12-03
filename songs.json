@@ -1,5 +1,5 @@
 {
-	"version" : "2026_11_07",
+	"version" : "2026_12_03",
 	"title" : "Default Songs List new",
 	"categories" : [{
 			"id" : "1",
@@ -8336,7 +8336,7 @@
 			},
 			"key" : "Em",
 			"dateCreated" : 1776470400000,
-			"dateModified" : 1776470400000
+			"dateModified" : 1796256000000
 		}, {
 			"id" : 1000515,
 			"name" : "התקווה",
@@ -8344,6 +8344,9 @@
 			"composers" : ["עממי"],
 			"lyricists" : ["נפתלי הרץ אימבר"],
 			"isPrivate" : true,
+			"playback": {
+				"youTubeVideoId" : "DGOEhvlz2eQ"
+			},
 			"categoryIds" : ["1"],
 			"lyrics" : {
 				"markupUrl" : "https://raw.githubusercontent.com/KidCrippler/songs/master/hebrew_ophir/page515.txt",
@@ -8351,7 +8354,24 @@
 			},
 			"key" : "Dm",
 			"dateCreated" : 1776470400000,
-			"dateModified" : 1776643200000
+			"dateModified" : 1796256000000
+		}, {
+			"id" : 1000516,
+			"name" : "באה מאהבה",
+			"singer" : "יהודית רביץ וגידי גוב",
+			"composers" : ["יהודית רביץ"],
+			"lyricists" : ["יענקל'ה רוטבליט"],
+			"playback": {
+				"youTubeVideoId" : "T41IHgch9Rc"
+			},
+			"categoryIds" : ["1"],
+			"lyrics" : {
+				"markupUrl" : "https://raw.githubusercontent.com/KidCrippler/songs/master/hebrew_ophir/page516.txt",
+				"markupVersion" : "1"
+			},
+			"key" : "Em",
+			"dateCreated" : 1669248000000,
+			"dateModified" : 1796256000000
 		}, {
 			"id" : 2000001,
 			"name" : "אדון שוקו",
@@ -17939,8 +17959,8 @@
 			"id" : 2000790,
 			"name" : "מישהו איתי כאן",
 			"singer" : "בניה ברבי",
-			"composers" : ["בניה ברבי", "אליעד נחום", "דודי בר דוד"],
-			"lyricists" : ["בניה ברבי", "אליעד נחום", "דודי בר דוד"],
+			"composers" : ["בניה ברבי","אליעד נחום","דודי בר דוד"],
+			"lyricists" : ["בניה ברבי","אליעד נחום","דודי בר דוד"],
 			"categoryIds" : ["1"],
 			"lyrics" : {
 				"markupUrl" : "https://raw.githubusercontent.com/KidCrippler/songs/master/hebrew_alon/apage790.txt"
@@ -17967,8 +17987,8 @@
 			"id" : 2000792,
 			"name" : "רולקס וקסקט",
 			"singer" : "עדן בן זקן",
-			"composers" : ["אביב פרץ", "עדן אטד", "רז קופרמן", "דרור מזרחי"],
-			"lyricists" : ["אביב פרץ", "עדן אטד", "רז קופרמן", "דרור מזרחי"],
+			"composers" : ["אביב פרץ","עדן אטד","רז קופרמן","דרור מזרחי"],
+			"lyricists" : ["אביב פרץ","עדן אטד","רז קופרמן","דרור מזרחי"],
 			"categoryIds" : ["1"],
 			"lyrics" : {
 				"markupUrl" : "https://raw.githubusercontent.com/KidCrippler/songs/master/hebrew_alon/apage792.txt"
@@ -17981,8 +18001,8 @@
 			"id" : 2000793,
 			"name" : "אחלום לנצח",
 			"singer" : "מופע הארנבות של דוקטור קספר",
-			"composers" : ["אורן ברזילי", "שי להב"],
-			"lyricists" : ["אורן ברזילי", "שי להב"],
+			"composers" : ["אורן ברזילי","שי להב"],
+			"lyricists" : ["אורן ברזילי","שי להב"],
 			"categoryIds" : ["1","5"],
 			"lyrics" : {
 				"markupUrl" : "https://raw.githubusercontent.com/KidCrippler/songs/master/hebrew_alon/apage793.txt"
@@ -22847,7 +22867,58 @@
 			},
 			"key" : "G",
 			"dateCreated" : 1778630400000,
-			"dateModified" : 1778630400000
+			"dateModified" : 1796256000000
+		}, {
+			"id" : 3000320,
+			"name" : "Lets Twist Again",
+			"singer" : "Chubby Checker",
+			"composers" : ["Kal Mann"," Dave Appell"],
+			"lyricists" : ["Kal Mann"," Dave Appell"],
+			"playback": {
+				"youTubeVideoId" : "eh8eb_ACLl8"
+			},
+			"categoryIds" : ["2"],
+			"lyrics" : {
+				"markupUrl" : "https://raw.githubusercontent.com/KidCrippler/songs/master/english_ophir/page320.txt"
+			},
+			"key" : "D",
+			"keyShiftToOriginal" : 1,
+			"dateCreated" : 1796256000000,
+			"dateModified" : 1796256000000
+		}, {
+			"id" : 3000321,
+			"name" : "Locked Out Of Heaven",
+			"singer" : "Bruno Mars",
+			"composers" : ["Bruno Mars"," Philip Lawrence"," Ari Levine"],
+			"lyricists" : ["Bruno Mars"," Philip Lawrence"," Ari Levine"],
+			"playback": {
+				"youTubeVideoId" : "e-fA-gBCkj0"
+			},
+			"categoryIds" : ["2"],
+			"lyrics" : {
+				"markupUrl" : "https://raw.githubusercontent.com/KidCrippler/songs/master/english_ophir/page321.txt"
+			},
+			"key" : "Dm",
+			"keyShiftToOriginal" : 0,
+			"dateCreated" : 1796256000000,
+			"dateModified" : 1796256000000
+		}, {
+			"id" : 3000322,
+			"name" : "Fame",
+			"singer" : "Irene Cara",
+			"composers" : ["Michael Gore"," Dean Pitchford"],
+			"lyricists" : ["Michael Gore"," Dean Pitchford"],
+			"playback": {
+				"youTubeVideoId" : "H1gMQ_q3FSM"
+			},
+			"categoryIds" : ["2"],
+			"lyrics" : {
+				"markupUrl" : "https://raw.githubusercontent.com/KidCrippler/songs/master/english_ophir/page322.txt"
+			},
+			"key" : "Em",
+			"keyShiftToOriginal" : 1,
+			"dateCreated" : 1796256000000,
+			"dateModified" : 1796256000000
 		}, {
 			"id" : 4000060,
 			"name" : "Lorelei",
