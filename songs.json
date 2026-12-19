@@ -18183,6 +18183,20 @@
 			"dateCreated" : 1797638400000,
 			"dateModified" : 1797638400000
 		}, {
+			"id" : 2000806,
+			"name" : "שלג על עירי",
+			"singer" : "רוחמה רז",
+			"composers" : ["נעמי שמר"],
+			"lyricists" : ["נעמי שמר"],
+			"categoryIds" : ["1"],
+			"lyrics" : {
+				"markupUrl" : "https://raw.githubusercontent.com/KidCrippler/songs/master/hebrew_alon/apage806.txt"
+			},
+			"key" : "Am",
+			"keyShiftToOriginal" : 4,
+			"dateCreated" : 1797638400000,
+			"dateModified" : 1797638400000
+		}, {
 			"id" : 3000001,
 			"name" : "You've Got to Hide Your Love Away",
 			"singer" : "The Beatles",
