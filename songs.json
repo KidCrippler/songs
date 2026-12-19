@@ -1,5 +1,5 @@
 {
-	"version" : "2026_12_17",
+	"version" : "2026_12_19",
 	"title" : "Default Songs List new",
 	"categories" : [{
 			"id" : "1",
@@ -18168,6 +18168,20 @@
 			"keyShiftToOriginal" : 0,
 			"dateCreated" : 1796515200000,
 			"dateModified" : 1796515200000
+		}, {
+			"id" : 2000805,
+			"name" : "סינדרלה",
+			"singer" : "סקסטה",
+			"composers" : ["אלדד שרים"],
+			"lyricists" : ["ענת שרים"],
+			"categoryIds" : ["1","5"],
+			"lyrics" : {
+				"markupUrl" : "https://raw.githubusercontent.com/KidCrippler/songs/master/hebrew_alon/apage805.txt"
+			},
+			"key" : "Em",
+			"keyShiftToOriginal" : 0,
+			"dateCreated" : 1797638400000,
+			"dateModified" : 1797638400000
 		}, {
 			"id" : 3000001,
 			"name" : "You've Got to Hide Your Love Away",
