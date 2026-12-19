@@ -25133,6 +25133,23 @@
 			"keyShiftToOriginal" : 1,
 			"dateCreated" : 1794009600000,
 			"dateModified" : 1794009600000
+		}, {
+			"id" : 4000216,
+			"name" : "Blame it on the Boogie",
+			"singer" : "The Jackson 5",
+			"composers" : ["Mick Jackson","Dave Jackson","Elmar Krohn"],
+			"lyricists" : ["Mick Jackson","Dave Jackson","Elmar Krohn"],
+			"playback": {
+				"youTubeVideoId" : "nqxVMLVe62U"
+			},
+			"categoryIds" : ["2","5"],
+			"lyrics" : {
+				"markupUrl" : "https://raw.githubusercontent.com/KidCrippler/songs/master/english_alon/page216.txt"
+			},
+			"key" : "Cm",
+			"keyShiftToOriginal" : 0,
+			"dateCreated" : 1797638400000,
+			"dateModified" : 1797638400000
 		}
 	]
 }
